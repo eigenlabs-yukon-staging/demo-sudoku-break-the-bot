@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "title": "Baseline: the Wikipedia example Sudoku",
+  "title": "A 21-clue Sudoku that makes the bot place 1079342 digits",
   "claims": [
-    "The puzzle 53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79 (the example Sudoku from Wikipedia's Sudoku article, 30 clues) is a valid Sudoku That Breaks the Bot entry under rules.md, and the protected bot checker scores it 51 placements."
+    "The puzzle ....2..1..78..5...............5..32..3....1.8..4.9....1......9...98.3..1.....14.. (21 clues) is a valid Sudoku That Breaks the Bot entry under rules.md: it is well formed, its clues do not clash and it has exactly one solution, and the protected bot checker scores it 1079342 placements."
   ],
   "experiments": [],
   "checks": [
     {
       "check": "bot",
       "inputs": {
-        "puzzle": "53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79"
+        "puzzle": "....2..1..78..5...............5..32..3....1.8..4.9....1......9...98.3..1.....14.."
       }
     }
   ]
