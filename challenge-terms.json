@@ -1,0 +1,21 @@
+{
+  "name": "Sudoku That Breaks the Bot",
+  "website": "https://yukon.org/demo-sudoku-break-the-bot",
+  "partA": {
+    "executionLocation": true,
+    "publication": true,
+    "ipAndPromotion": true,
+    "dataInventory": true,
+    "coveredData": true,
+    "rewards": true,
+    "thirdParties": true,
+    "licensing": true
+  },
+  "requirements": "none",
+  "openSourceComponents": [],
+  "verifier": "none",
+  "prizeAdministrator": "none",
+  "promoters": [],
+  "yukonPoints": true,
+  "deviations": []
+}
