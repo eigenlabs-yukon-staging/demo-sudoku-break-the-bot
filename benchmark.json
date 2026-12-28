@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 2,
+  "name": "demo-sudoku-break-the-bot",
+  "tracks": [
+    {
+      "name": "main",
+      "description": "Sudoku That Breaks the Bot",
+      "category": "math",
+      "mode": "pareto",
+      "promotionMode": "automatic",
+      "direction": "+",
+      "objectives": [
+        {
+          "name": "bot_placements",
+          "direction": "+"
+        }
+      ],
+      "paretoPolicies": {
+        "scoring": {},
+        "validity": {}
+      },
+      "editablePaths": [
+        "submission"
+      ],
+      "submissionAdmission": {
+        "version": 1,
+        "submissionReferencesEnabled": false
+      },
+      "setupCommand": [
+        "llm-verifier",
+        "intake",
+        "--root",
+        ".",
+        "--out",
+        ".yukon/work/intake.json"
+      ],
+      "benchmarkCommand": [
+        "llm-verifier",
+        "finalize",
+        "--intake",
+        ".yukon/work/intake.json",
+        "--initial",
+        ".yukon/work/initial.json",
+        "--initial-review",
+        ".yukon/work/review.json",
+        "--score",
+        ".yukon/score.json",
+        "--dossier",
+        ".yukon/dossier.json"
+      ],
+      "scorePath": ".yukon/score.json",
+      "maxSubmissionBytes": 262144,
+      "runner": {
+        "provider": "github-actions",
+        "workflow": "benchmark.yml",
+        "scoreArtifactName": "benchmark-score",
+        "maxConcurrentWorkflows": 2,
+        "artifactArchive": {
+          "prefixes": [
+            "llmv-",
+            "verifier-"
+          ]
+        }
+      },
+      "measure": {
+        "axes": [
+          {
+            "objective": "bot_placements",
+            "label": "bot_placements",
+            "unit": ""
+          }
+        ],
+        "complexityTabs": []
+      }
+    }
+  ]
+}

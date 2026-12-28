@@ -1,0 +1,69 @@
+[
+  {
+    "id": "newspaper-baseline",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79"
+    },
+    "expected": {
+      "passed": true,
+      "placements": 51,
+      "capped": false
+    }
+  },
+  {
+    "id": "ai-escargot",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "1....7.9..3..2...8..96..5....53..9...1..8...26....4...3......1..4......7..7...3.."
+    },
+    "expected": {
+      "passed": true,
+      "placements": 217
+    }
+  },
+  {
+    "id": "anti-brute-force",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "..............3.85..1.2.......5.7.....4...1...9.......5......73..2.1........4...9"
+    },
+    "expected": {
+      "passed": true,
+      "placements": 45267
+    }
+  },
+  {
+    "id": "two-solutions",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "................................................................................."
+    },
+    "expected": {
+      "passed": false,
+      "placements": 0
+    }
+  },
+  {
+    "id": "clash",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "11..............................................................................."
+    },
+    "expected": {
+      "passed": false,
+      "placements": 0
+    }
+  },
+  {
+    "id": "bad-char",
+    "check": "bot",
+    "inputs": {
+      "puzzle": "x3..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79"
+    },
+    "expected": {
+      "passed": false,
+      "placements": 0
+    }
+  }
+]
