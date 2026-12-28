@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "title": "Baseline: the Wikipedia example Sudoku",
+  "title": "A 17-clue Sudoku that keeps the bot busy past the 2,000,000 cap",
   "claims": [
-    "The puzzle 53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79 (the example Sudoku from Wikipedia's Sudoku article, 30 clues) is a valid Sudoku That Breaks the Bot entry under rules.md, and the protected bot checker scores it 51 placements."
+    "The puzzle 56.1...4....8..............3.1.4.....2......8......7..4.....53.7....8......2..... (17 clues) is a valid Sudoku That Breaks the Bot entry under rules.md: it is well formed, its clues do not clash and it has exactly one solution, and the protected bot checker scores it 2000000 placements, reporting capped: true."
   ],
   "experiments": [],
   "checks": [
     {
       "check": "bot",
       "inputs": {
-        "puzzle": "53..7....6..195....98....6.8...6...34..8.3..17...2...6.6....28....419..5....8..79"
+        "puzzle": "56.1...4....8..............3.1.4.....2......8......7..4.....53.7....8......2....."
       }
     }
   ]
